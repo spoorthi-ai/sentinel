@@ -4,7 +4,7 @@ const { Server } = require('socket.io');
 const cors = require('cors');
 const { initSocketHandler } = require('./socketHandler');
 const redis = require('redis');
-const client = redis.createClient(); // Connects to local Redis
+const client = redis.createClient(); 
 const app = express();
 app.use(cors());
 
